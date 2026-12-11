@@ -2,6 +2,13 @@
 
 This standalone repo holds the public Civic AI Club showcase site at Pomfret School. Teachers and staff bring time-consuming chores, student developers build tools, and this site shows those cases at https://civicaiclub.github.io.
 
+## Status (as of December 11, 2026)
+
+- **Shipped:** the term showcase deck at `/showcase/` (#17, Nov 18) with recordings of the real tools (#18, #19, Nov 19); version-aware health monitoring (#9); the October 30 update with Case F delivered and its case page (#11, #12); case leads and built-by credits (#13 to #16).
+- **Open:** no open pull requests. Some case statuses are behind their repos: Case E's file says "Building a first demo", Case G's says "First meeting being scheduled" and Case H's says "First meeting held". `src/data/numbers.json` was last checked October 30. Seven merged feature branches are still on GitHub.
+- **Next:** a content pass that refreshes the Case E, G and H statuses and re-checks every number. Case G should wait until after Candlelight on December 15.
+- **Waiting on:** Cayden to decide when the next site update runs.
+
 ## Beginner quick start
 
 Full guide: https://github.com/CivicAIClub/docs/blob/main/developer-onboarding.md
